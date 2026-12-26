@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T13:56:12.466Z",
-  "riotIdsUpdatedAt": "2026-12-26T06:41:38.831Z",
+  "generatedAt": "2026-12-26T22:16:28.758Z",
+  "riotIdsUpdatedAt": "2026-12-26T22:16:06.099Z",
   "players": [
     {
       "handle": "13RD",
@@ -19554,8 +19554,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 1090,
-            "act": "EPISODE 9: ACT III"
+            "rr": 1170,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -19563,8 +19563,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 1090,
-        "act": "EPISODE 9: ACT III"
+        "rr": 1170,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "ONG Xiesta#0324",
       "peakPuuid": "8d421507-3511-5901-aa1e-af38b06bb0ba"
@@ -20018,8 +20018,8 @@
           "peak": {
             "tier": 27,
             "name": "Radiant",
-            "rr": 844,
-            "act": "EPISODE 5: ACT III"
+            "rr": 902,
+            "act": "V26: ACT VI"
           },
           "peakStatus": "ok"
         }
@@ -20027,8 +20027,8 @@
       "peak": {
         "tier": 27,
         "name": "Radiant",
-        "rr": 844,
-        "act": "EPISODE 5: ACT III"
+        "rr": 902,
+        "act": "V26: ACT VI"
       },
       "peakRiotId": "Akrapovič#namoy",
       "peakPuuid": "f38b06f1-35a7-52e7-9ee8-a55ae5fc5eca"
@@ -20839,6 +20839,6 @@
       "peakPuuid": "a823fe45-e374-57e8-80a8-a5aea2018a22"
     }
   ],
-  "resolvedAt": "2026-12-26T13:59:38.860Z",
+  "resolvedAt": "2026-12-26T22:18:28.087Z",
   "resolvedAccounts": 777
 }
